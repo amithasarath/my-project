@@ -1,0 +1,19 @@
+[project]
+name = "my-project"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Amitha M D",email = "amithamd@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+]
+
+[tool.poetry.dependencies]
+my-package1 = {git = "https://github.com/amithasarath/my-package1.git", rev = "cd64f27d1139bd054e6778fba93bb9928984a0d0"}
+my-package2 = {git = "https://github.com/amithasarath/my-package2.git", rev = "aefeaac502251467b11cf3bf2a62189d63e12b8e"}
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
